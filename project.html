@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project.css">
+    <title>NayePankh Foundation - Clone</title>
+
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">NayePankh</div>
+        <div class="logo"><img src="https://media.istockphoto.com/id/184183426/photo/3d-rgb-feather-logo.webp?a=1&b=1&s=612x612&w=0&k=20&c=vDUBk9yQmawiTBgIRcizkVKb_3fDvjCHlq6G0ts7KWo=" width="100" height="100" alt="NayePankh Logo"></div>
+     <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Our Work</a></li>
+            <li><button class="toggle-btn" id="darkModeBtn">Dark Mode</button></li>
+        </ul>
+    </div>
+
+    <div class="hero">
+        <h1>Giving Wings to Underprivileged Dreams</h1>
+        <p>We are a team of youngsters trying to help people by providing food, proper education, and health support to those who need it the most.</p>
+        <button class="btn-donate">Donate Now</button>
+    </div>
+
+    <div class="section-work">
+        <h2>Our Main Initiatives</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Food Drives</h3>
+                <p>We pack and distribute fresh meals to poor families and homeless people living on the streets.</p>
+            </div>
+            <div class="card">
+                <h3>Menstrual Hygiene</h3>
+                <p>We visit slums to distribute sanitary pads and educate young women about health and hygiene.</p>
+            </div>
+            <div class="card">
+                <h3>Child Education</h3>
+                <p>We help small kids with basic stationary kits, books, and basic learning classes.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const btn = document.getElementById('darkModeBtn');
+        
+        btn.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            
+            if(document.body.classList.contains('dark-mode')) {
+                btn.textContent = "Light Mode";
+            } else {
+                btn.textContent = "Dark Mode";
+            }
+        });
+    </script>
+</body>
+</html>
